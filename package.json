@@ -1,0 +1,45 @@
+{
+  "name": "openclaw-skill-composer",
+  "version": "1.0.0",
+  "description": "Visual workflow builder for OpenClaw skills - compose, connect, and deploy agent workflows",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --ext .ts,.tsx",
+    "export": "next build && next export"
+  },
+  "keywords": [
+    "openclaw",
+    "workflow",
+    "automation",
+    "visual-programming",
+    "ai-agents"
+  ],
+  "author": "Alex <alex@openclaw.dev>",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^14.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "reactflow": "^11.10.4",
+    "@radix-ui/react-select": "^2.0.0",
+    "@radix-ui/react-dialog": "^1.0.5",
+    "@radix-ui/react-toast": "^1.1.5",
+    "lucide-react": "^0.312.0",
+    "zustand": "^4.5.0",
+    "js-yaml": "^4.1.0",
+    "prettier": "^3.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "@types/react": "^18.2.48",
+    "typescript": "^5.3.3",
+    "tailwindcss": "^3.4.1",
+    "postcss": "^8.4.33",
+    "autoprefixer": "^10.4.17",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.1.0"
+  }
+}
